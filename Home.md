@@ -62,7 +62,7 @@ Automatic updates are not available.
 > * Play Button: Plays the downloaded file on the spot.
 > * Open Folder Button: Opens the folder where the downloaded file is located.
 
-## AUdio
+## Audio
 
 ### Metadata
 
@@ -81,7 +81,7 @@ Automatic updates are not available.
 > * Since the program cannot automatically detect playlists, please enable this option only when downloading playlists.
 > * Otherwise, an "NA" folder will be generated inside the "Playlist" folder, and the downloaded files will be saved in there.
 
-### AUdio Only
+### Audio Only
 
 > Downloads only the audio file.
 
